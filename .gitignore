@@ -1,0 +1,5 @@
+### CSV-Mod gitignore ###
+# gitignore file for CSV-Mod
+#inputs and outputs folders
+inputs/*
+outputs/*
